@@ -7,8 +7,9 @@ here as signed, verifiable release assets.
 Control your PlaiiinLight LED lamps from a native app: discover them on your
 network, compose effects with AI, stream images live, draw pixel art and save
 it on the lamp, save and recall scenes (timed ones too, with cues and fades),
-start Plays on several lamps at the same moment, group lamps into swarms, and
-manage on-device scripts.
+start Plays on several lamps at the same moment, group lamps into swarms,
+manage on-device scripts, and describe a lamp you built yourself from strips,
+rings and matrices as a custom form.
 
 ## Download
 
